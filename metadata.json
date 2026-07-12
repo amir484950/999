@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Shahran Smart Cover Generator",
+  "description": "کاور ساز هوشمند شهران - ابزار هوشمند طراحی کاورهای جذاب فروشگاهی با پشتیبانی از هوش مصنوعی و فرمان صوتی/متنی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
